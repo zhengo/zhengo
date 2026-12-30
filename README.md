@@ -1,10 +1,31 @@
-# zhengo
+![zhengo · 机器人结构设计与实用工具](assets/bench.svg)
 
-我做机器人结构设计，也给自己和同行做趁手的工具。  
-I design robot mechanisms and build tools for CAD and the workshop.
+我做机器人结构设计，也给自己和同行写工具。这三款小工具分别用在画图、打样和给同事演示操作的时候。
 
-## Projects · 项目
+I design robot mechanisms and build tools for CAD, 3D printing, and sharing how things work.
 
-| [走马 · Zouma](https://github.com/zhengo/Zouma) | [竹哨 · BambuWatch](https://github.com/zhengo/BambuWatch) |
-| :--- | :--- |
-| 在 CATIA V5 和 SOLIDWORKS 里选标准件、按孔放置、做阵列。若合 RUOHE 出品。 [示意图](https://github.com/zhengo/Zouma/blob/main/docs/quick.png) | 在 Windows 托盘看多台拓竹打印机的进度和异常。已实机验证 H2D Pro。 [示意图](https://github.com/zhengo/BambuWatch/blob/248b16c19caf96689131bd239ef65a3c8d76f0da/docs/overview-166.png) |
+## 工作台上的三个工具
+
+<a href="https://github.com/zhengo/Zouma"><img src="assets/horse.svg" width="64" height="64" align="left" alt="走马"></a>
+
+**[走马 ZOUMA](https://github.com/zhengo/Zouma)**　·　CAD 装配  
+在 CATIA V5 或 SOLIDWORKS 里选好标准件，按孔放第一颗螺钉，再沿圆周或直线排好其余几颗。  
+[Windows 正式版](https://github.com/zhengo/Zouma/releases/latest) · [独立许可](https://github.com/zhengo/Zouma/blob/main/LICENSE) · 若合 RUOHE 出品
+
+<br clear="left">
+
+<a href="https://github.com/zhengo/BambuWatch"><img src="assets/bambuwatch.png" width="64" height="64" align="left" alt="竹哨"></a>
+
+**[竹哨 BambuWatch](https://github.com/zhengo/BambuWatch)**　·　3D 打印  
+在托盘查看多台拓竹打印机的进度和异常。局域网只读，目前仅 H2D Pro 经过实机验证。  
+[Windows 正式版](https://github.com/zhengo/BambuWatch/releases/latest) · [MIT](https://github.com/zhengo/BambuWatch/blob/main/LICENSE) · 独立社区项目
+
+<br clear="left">
+
+<a href="https://github.com/zhengo/LocalScreenRecorder"><img src="assets/cunmou.svg" width="64" height="64" align="left" alt="寸眸"></a>
+
+**[寸眸 cunmou](https://github.com/zhengo/LocalScreenRecorder)**　·　屏幕录制  
+只录画面，在本机保存和压缩 MP4。首次使用推荐原生版，FF 版需自备 FFmpeg。  
+[Windows 正式版](https://github.com/zhengo/LocalScreenRecorder/releases/latest) · [MIT](https://github.com/zhengo/LocalScreenRecorder/blob/main/LICENSE)
+
+<br clear="left">

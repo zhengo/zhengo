@@ -1,8 +1,8 @@
 ![zhengo · 机器人结构设计与实用工具](assets/bench.svg)
 
-我做机器人结构设计，也给自己和同行写工具。这三款小工具分别用在画图、打样和给同事演示操作的时候。
+我做机器人结构设计，也给自己和同行写工具。**所有开发均由 AI 辅助。**
 
-I design robot mechanisms and build tools for CAD, 3D printing, and sharing how things work.
+I design robot mechanisms and build tools for CAD, 3D printing, and sharing how things work. All development is AI-assisted.
 
 ## 工作台上的三个工具
 

@@ -10,7 +10,7 @@ I design robot mechanisms and build tools for CAD, 3D printing, and sharing how 
 
 **[走马 ZOUMA](https://github.com/zhengo/Zouma)**　·　CAD 装配  
 在 CATIA V5 或 SOLIDWORKS 里选好标准件，按孔放第一颗螺钉，再沿圆周或直线排好其余几颗。  
-[Windows 正式版](https://github.com/zhengo/Zouma/releases/latest) · [独立许可](https://github.com/zhengo/Zouma/blob/main/LICENSE) · 若合 RUOHE 出品
+[Windows 正式版](https://github.com/zhengo/Zouma/releases/latest) · [独立许可](https://github.com/zhengo/Zouma/blob/main/LICENSE) · 合璧 duorb 出品
 
 <br clear="left">
 
@@ -22,10 +22,10 @@ I design robot mechanisms and build tools for CAD, 3D printing, and sharing how 
 
 <br clear="left">
 
-<a href="https://github.com/zhengo/LocalScreenRecorder"><img src="assets/cunmou.svg" width="64" height="64" align="left" alt="寸眸"></a>
+<a href="https://github.com/zhengo/Cunmou"><img src="assets/cunmou.svg" width="64" height="64" align="left" alt="寸眸"></a>
 
-**[寸眸 cunmou](https://github.com/zhengo/LocalScreenRecorder)**　·　屏幕录制  
+**[寸眸 cunmou](https://github.com/zhengo/Cunmou)**　·　屏幕录制  
 只录画面，在本机保存和压缩 MP4。首次使用推荐原生版，FF 版需自备 FFmpeg。  
-[Windows 正式版](https://github.com/zhengo/LocalScreenRecorder/releases/latest) · [MIT](https://github.com/zhengo/LocalScreenRecorder/blob/main/LICENSE)
+[Windows 正式版](https://github.com/zhengo/Cunmou/releases/latest) · [MIT](https://github.com/zhengo/Cunmou/blob/main/LICENSE)
 
 <br clear="left">
